@@ -1,0 +1,51 @@
+student_id,student_name,subject,marks,grade
+S001,Rahul Sharma,Mathematics,85,A
+S001,Rahul Sharma,Science,78,B
+S001,Rahul Sharma,English,90,A
+S001,Rahul Sharma,History,72,B
+S001,Rahul Sharma,Computer Science,95,A
+S002,Priya Patel,Mathematics,92,A
+S002,Priya Patel,Science,88,A
+S002,Priya Patel,English,76,B
+S002,Priya Patel,History,83,A
+S002,Priya Patel,Computer Science,91,A
+S003,Amit Verma,Mathematics,65,C
+S003,Amit Verma,Science,70,B
+S003,Amit Verma,English,68,C
+S003,Amit Verma,History,74,B
+S003,Amit Verma,Computer Science,80,A
+S004,Sneha Singh,Mathematics,78,B
+S004,Sneha Singh,Science,82,A
+S004,Sneha Singh,English,88,A
+S004,Sneha Singh,History,79,B
+S004,Sneha Singh,Computer Science,85,A
+S005,Karan Mehta,Mathematics,55,D
+S005,Karan Mehta,Science,60,C
+S005,Karan Mehta,English,72,B
+S005,Karan Mehta,History,58,D
+S005,Karan Mehta,Computer Science,67,C
+S006,Divya Joshi,Mathematics,91,A
+S006,Divya Joshi,Science,87,A
+S006,Divya Joshi,English,93,A
+S006,Divya Joshi,History,86,A
+S006,Divya Joshi,Computer Science,89,A
+S007,Rohan Gupta,Mathematics,74,B
+S007,Rohan Gupta,Science,69,C
+S007,Rohan Gupta,English,77,B
+S007,Rohan Gupta,History,71,B
+S007,Rohan Gupta,Computer Science,82,A
+S008,Anjali Mishra,Mathematics,88,A
+S008,Anjali Mishra,Science,91,A
+S008,Anjali Mishra,English,84,A
+S008,Anjali Mishra,History,87,A
+S008,Anjali Mishra,Computer Science,93,A
+S009,Vikram Rao,Mathematics,62,C
+S009,Vikram Rao,Science,67,C
+S009,Vikram Rao,English,70,B
+S009,Vikram Rao,History,65,C
+S009,Vikram Rao,Computer Science,73,B
+S010,Pooja Nair,Mathematics,83,A
+S010,Pooja Nair,Science,79,B
+S010,Pooja Nair,English,86,A
+S010,Pooja Nair,History,81,A
+S010,Pooja Nair,Computer Science,88,A
